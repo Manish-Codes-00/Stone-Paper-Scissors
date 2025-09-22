@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin:0;
+}
+
+body{
+    padding-top: 2vmin;
+    background-color: rgb(86, 76, 107);
+}
+
+h1{
+    font-size: 9vmin;
+}
+
+.player{
+    margin: 3vmin;
+}
+.choice{
+    cursor: pointer;
+    margin: 4vmin;
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 50%;
+    border: 1vmin solid black;
+}
+
+.choice:hover{
+    opacity: .5;
+}
+.container{
+    padding: 2vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.score-board{
+    padding: 2vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+#msg{
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: rgb(30, 30, 56);
+    color: antiquewhite;
+    font-size: 2.5rem;
+}
